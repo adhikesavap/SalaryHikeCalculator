@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroller"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:padding="16dp"
+    android:scrollbarStyle="outsideOverlay">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ============ Header ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_header"
+            android:elevation="4dp"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="@string/header_sub"
+                android:textSize="13sp"
+                android:textColor="#CBE2F5" />
+        </LinearLayout>
+
+        <!-- ============ Inputs ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:elevation="2dp"
+            android:padding="18dp">
+
+            <!-- Previous take-home -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView style="@style/FieldLabel" android:text="@string/lbl_prev_th" />
+
+                <TextView
+                    style="@style/FieldHint"
+                    android:layout_marginLeft="7dp"
+                    android:text="@string/hint_prev_th" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_field">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="5dp"
+                    android:text="₹"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_muted" />
+
+                <EditText
+                    android:id="@+id/etPrevTh"
+                    style="@style/MoneyInput"
+                    android:hint="25000"
+                    android:imeOptions="actionNext" />
+            </LinearLayout>
+
+            <!-- Present take-home -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView style="@style/FieldLabel" android:text="@string/lbl_pres_th" />
+
+                <TextView
+                    style="@style/FieldHint"
+                    android:layout_marginLeft="7dp"
+                    android:text="@string/hint_pres_th" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_field">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="5dp"
+                    android:text="₹"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_muted" />
+
+                <EditText
+                    android:id="@+id/etPresTh"
+                    style="@style/MoneyInput"
+                    android:hint="31000"
+                    android:imeOptions="actionNext" />
+            </LinearLayout>
+
+            <!-- Previous CTC -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView style="@style/FieldLabel" android:text="@string/lbl_prev_ctc" />
+
+                <TextView
+                    style="@style/FieldHint"
+                    android:layout_marginLeft="7dp"
+                    android:text="@string/hint_prev_ctc" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_field">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="5dp"
+                    android:text="₹"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_muted" />
+
+                <EditText
+                    android:id="@+id/etPrevCtc"
+                    style="@style/MoneyInput"
+                    android:hint="340000"
+                    android:imeOptions="actionDone" />
+            </LinearLayout>
+
+            <!-- Advanced toggle -->
+            <TextView
+                android:id="@+id/tvAdvToggle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:paddingRight="8dp"
+                android:text="▸  Advanced settings"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary" />
+
+            <LinearLayout
+                android:id="@+id/advBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView style="@style/FieldLabel" android:text="@string/lbl_loading" />
+
+                    <TextView
+                        style="@style/FieldHint"
+                        android:layout_marginLeft="7dp"
+                        android:text="@string/hint_loading" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_field">
+
+                    <EditText
+                        android:id="@+id/etLoading"
+                        style="@style/MoneyInput"
+                        android:paddingLeft="14dp"
+                        android:text="16.81"
+                        android:imeOptions="actionDone" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingRight="14dp"
+                        android:text="%"
+                        android:textSize="19sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_muted" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp"
+                    android:background="@drawable/bg_note"
+                    android:padding="12dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="@string/note_loading"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_muted" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ============ Buttons ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCalculate"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="2"
+                android:background="@drawable/btn_primary"
+                android:text="@string/btn_calculate"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:textColor="@color/white"
+                android:stateListAnimator="@null" />
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="10dp"
+                android:background="@drawable/btn_secondary"
+                android:text="@string/btn_reset"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:textColor="@color/text_muted"
+                android:stateListAnimator="@null" />
+        </LinearLayout>
+
+        <!-- ============ Results ============ -->
+        <LinearLayout
+            android:id="@+id/cardResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="8dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:elevation="2dp"
+            android:padding="18dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/results"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12"
+                android:textColor="@color/text_faint" />
+
+            <!-- Monthly increment -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView style="@style/ResultLabel" android:text="@string/res_increment" />
+
+                <TextView
+                    android:id="@+id/tvIncrement"
+                    style="@style/ResultValue"
+                    android:textColor="@color/positive"
+                    android:text="—" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/divider" />
+
+            <!-- Take-home hike -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView style="@style/ResultLabel" android:text="@string/res_th_hike" />
+
+                <TextView
+                    android:id="@+id/tvThHike"
+                    style="@style/ResultValue"
+                    android:textColor="@color/positive"
+                    android:text="—" />
+            </LinearLayout>
+
+            <!-- New CTC highlight -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_highlight"
+                android:padding="14dp">
+
+                <TextView
+                    style="@style/ResultLabel"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_dark"
+                    android:text="@string/res_new_ctc" />
+
+                <TextView
+                    android:id="@+id/tvNewCtc"
+                    style="@style/ResultValue"
+                    android:textSize="22sp"
+                    android:textColor="@color/primary_dark"
+                    android:text="—" />
+            </LinearLayout>
+
+            <!-- CTC hike -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal">
+
+                <TextView style="@style/ResultLabel" android:text="@string/res_ctc_hike" />
+
+                <TextView
+                    android:id="@+id/tvCtcHike"
+                    style="@style/ResultValue"
+                    android:textColor="@color/primary"
+                    android:text="—" />
+            </LinearLayout>
+
+            <!-- Basis -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/bg_note"
+                android:padding="13dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/basis_title"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08"
+                    android:textAllCaps="true"
+                    android:textColor="@color/text_faint" />
+
+                <TextView
+                    android:id="@+id/tvBasis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:lineSpacingExtra="4dp"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_muted"
+                    android:text="—" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="3dp"
+                android:text="@string/disclaimer"
+                android:textSize="11sp"
+                android:textColor="@color/text_faint" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

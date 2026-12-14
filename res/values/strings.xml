@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Salary Hike Calculator</string>
+    <string name="header_sub">Take-home increment and estimated new CTC</string>
+
+    <string name="lbl_prev_th">Previous Take-Home Salary</string>
+    <string name="hint_prev_th">per month</string>
+    <string name="lbl_pres_th">Present Take-Home Salary</string>
+    <string name="hint_pres_th">per month</string>
+    <string name="lbl_prev_ctc">Previous CTC</string>
+    <string name="hint_prev_ctc">per annum</string>
+
+    <string name="adv_show">Advanced settings</string>
+    <string name="lbl_loading">Employer cost loading</string>
+    <string name="hint_loading">applied to the annual increment</string>
+    <string name="note_loading" formatted="false">Default 16.81% = employer PF 12% + gratuity 4.81%. The grossed-up increment is added to your previous CTC and rounded to the nearest ₹1,000.</string>
+
+    <string name="btn_calculate">CALCULATE</string>
+    <string name="btn_reset">RESET</string>
+
+    <string name="results">RESULTS</string>
+    <string name="res_increment">Monthly Increment</string>
+    <string name="res_th_hike">Take-Home Hike</string>
+    <string name="res_new_ctc">New CTC (estimated)</string>
+    <string name="res_ctc_hike">CTC Hike</string>
+    <string name="basis_title">How the new CTC was derived</string>
+    <string name="disclaimer">Take-home hike is exact. CTC is an estimate — your company\'s actual structure may allocate benefits differently.</string>
+
+    <string name="err_empty">Required</string>
+    <string name="err_number">Enter a valid number</string>
+    <string name="err_positive">Must be greater than 0</string>
+    <string name="err_ctc_low">Previous CTC is below your annual take-home</string>
+    <string name="err_loading">Enter 0 – 100</string>
+</resources>

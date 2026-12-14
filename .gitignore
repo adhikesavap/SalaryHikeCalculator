@@ -1,0 +1,17 @@
+# build output
+build/
+
+# signing material must never be committed
+keystore/
+*.jks
+*.keystore
+signing.env
+
+# APKs are published as GitHub Release assets, not stored in the repo
+*.apk
+
+# editors
+.idea/
+.vscode/
+*.iml
+local.properties
